@@ -33,9 +33,10 @@
 | address | string | not null, unique |
 | city | string | not null |
 | state | string | not null |
+| zipCode | int | not null |
 | country | string | not null |
-| lat | decimal | not null, unique |
-| lng | decimal | not null, unique |
+| lat | decimal | nullable, unique |
+| lng | decimal | nullable, unique |
 | name | string | not null, unique |
 | price | decimal | not null |
 | created_at | timestamp  | not null |
