@@ -7,8 +7,8 @@
 * Logged out users are directed to the home page.
 
 ## 2. Spot creation, view Spots, update Spots, delete Spots
-* Only logged in users can create, update, and delete Spots.
-* Logged out users are only able to view Spots.
+* Only logged in users can create, edit, and delete Spots.
+* Logged out and logged in users are able to view Spots.
 * Logged out users will be prompted to login or signup when trying to perform unauthorized actions on Spots.
 
 ## 3. Bookings
