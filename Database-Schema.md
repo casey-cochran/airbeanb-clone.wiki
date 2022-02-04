@@ -51,6 +51,7 @@
 | spotId | int | not null, unique, foreign key |
 | userId | int | not null, unique, foreign key |
 | review | text | not null |
+| rating | int | not null | 
 | created_at | timestamp  | not null |
 | updated_at | timestamp | not null |
 
