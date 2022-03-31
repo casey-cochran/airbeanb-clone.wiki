@@ -16,6 +16,9 @@
 * Logged in users are able to cancel their booking. 
 * Logged in users can make multiple bookings. 
 
-## 4. Reviews 
+## In Production : 
+
+# Reviews
+
 * Logged in users will be able to submit reviews for bookings they have stayed at.
 * Logged in users will be able to edit or delete their review for a booking. 
